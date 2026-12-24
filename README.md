@@ -26,7 +26,7 @@ Create Tap M1 focuses on simplicity without the complexity of larger video recor
 
 ## Screenshot
 
-![Create Tap M1 Screenshot](screenshot.webp)
+screenshot.webp
 
 The Create Tap M1 interface features a clean, dark macOS design with simple Record and Stop controls, a selectable audio source, a recording status indicator, and a large display preview area.
 
