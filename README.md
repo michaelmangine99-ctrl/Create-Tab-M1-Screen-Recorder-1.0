@@ -24,6 +24,14 @@ Create Tap M1 focuses on simplicity without the complexity of larger video recor
 - Available disk space for recordings.
 - Screen recording and applicable audio permissions.
 
+## Screenshot
+
+![Create Tap M1 Screenshot](screenshot.webp)
+
+The Create Tap M1 interface features a clean, dark macOS design with simple Record and Stop controls, a selectable audio source, a recording status indicator, and a large display preview area.
+
+Create Tap supports screen recording with system audio, making it ideal for capturing gameplay, software demonstrations, and video tutorials.  
+
 ## Download and Installation
 
 1. Download `Create-Tap-M1-With-Icon.zip` from the GitHub Releases section.
