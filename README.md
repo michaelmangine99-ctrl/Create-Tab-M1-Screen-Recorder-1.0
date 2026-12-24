@@ -25,7 +25,6 @@ Create Tap M1 focuses on simplicity without the complexity of larger video recor
 - Screen recording and applicable audio permissions.
 
 ## Screenshot
-## Screenshot
 
 <p align="center">
   <img src="screenshot.webp" alt="Create Tap M1 Screen and Audio Recorder" width="850">
